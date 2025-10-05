@@ -1,10 +1,13 @@
 // Skills Section Logo's
+
 // change according to your need 
 import htmlLogo from './assets/tech_logo/html.png';
 import cssLogo from './assets/tech_logo/css.png';
 import javascriptLogo from './assets/tech_logo/javascript.png';
 import reactjsLogo from './assets/tech_logo/reactjs.png';
 
+
+import movierecLogo from './assets/work_logo/movie_rec.png';
 
 import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
 import gsapLogo from './assets/tech_logo/gsap.png';
@@ -26,7 +29,6 @@ import gitLogo from './assets/tech_logo/git.png';
 import githubLogo from './assets/tech_logo/github.png';
 import vscodeLogo from './assets/tech_logo/vscode.png';
 import postmanLogo from './assets/tech_logo/postman.png';
-
 import vercelLogo from './assets/tech_logo/vercel.png';
 
 
@@ -85,8 +87,6 @@ export const SkillsInfo = [
 ];
 // ------------------------------SKILL INFO ALL DONE----------------------------------------------------------------
 
-// ---------------------------THE PORTION BELOW THIS NEEDs TO BE CHANGED----------------------------------------------------------------
-
 // ------------------------------FIRST CHANGE EDUCATION INFO ----------------------------------------------------------------
 export const education = [
   {
@@ -95,7 +95,7 @@ export const education = [
     school: "Udaishwar Public School, Haridwar, Uttarakhand",
     date: "Apr 2022 - Mar 2023",
     grade: "77.4%",
-    desc: `Completed Class 12 under the CBSE board with Physics, Chemistry, Mathematics, Informatics Practices, English, and Physical Education.`,
+    desc: `Completed Class 12 under the CBSE board with Physics, Chemistry, Mathematics, Informatics Practices.`,
     degree: "CBSE (Class XII)",
     // subjects: [
     //   { name: "English", marks: 89 },
@@ -112,7 +112,7 @@ export const education = [
     school: "Udaishwar Public School, Haridwar, Uttarakhand",
     date: "Apr 2020 - Mar 2021",
     grade: "78.4%",
-    desc: `Completed Class 10 under the CBSE board with English, Hindi, Mathematics, Science, Social Science, and Information Technology.`,
+    desc: `Completed Class 10 under the CBSE board with Mathematics, Science, and Information Technology.`,
     degree: "CBSE (Class X)",
     // subjects: [
     //   { name: "English", marks: 71 },
@@ -135,18 +135,25 @@ export const education = [
 
 // -------------------------CHANGE GITHUB AND WEBAPP LINK OF EACH PROJECTS IF DEPLOYED----------------------------------------------------------------
 
-// export const projects = [
-//   {
-//     id: 0,
-//     title: "MovieMania",
-//     description:
-//       "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
-//     image: movierecLogo,
-//     tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
-//     github: "https://github.com/codingmastr/Movie-Recommendation-App",
-//     webapp: "https://movie-recommendation-app-jet.vercel.app/",
-//   },
-// ];
+export const projects = [
+  {
+    id: 0,
+    title: "MovieRecommender",
+    description:
+      "A React-based web application that provides movie recommendations based on different criteria, such as genres, user preferences, and popular trends. The intuitive design and smooth experience make it a go-to app for movie enthusiasts.",
+    image: movierecLogo,
+    tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
+    github: "https://github.com/Vashu-Kumar/MovieRecommender",
+    webapp: "https://movie-recommender-six-kappa.vercel.app/",
+  },
+];
+
+
+
+
+
+
+
 
 
 

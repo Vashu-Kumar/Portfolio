@@ -45,21 +45,21 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a full-stack developer, skilled in both front-end and
-            back-end development, I specialize in the MERN stack and other
-            modern technologies to create seamless user experiences and
-            efficient solutions.
+            I’m a Full-Stack Developer skilled in both front-end and
+            back-end development. I specialize in the MERN stack and
+            Java, building seamless, scalable, and efficient
+            web applications with modern technologies
           </p>
 
 
 
 
-          
-{/* -----------------------------RESUME LINK  NEEDS TO BE CAHNGED---------------------------------------------------------------- */}
+
+          {/* -----------------------------RESUME LINK  NEEDS TO BE CAHNGED---------------------------------------------------------------- */}
 
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1_pLl2wjYVCU-wnqXIhjhYr0YC0SJXvwv/view?usp=sharing"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
@@ -70,10 +70,11 @@ const About = () => {
           >
             DOWNLOAD CV
           </a>
-          
+
         </div>
         {/* Right Side */}
-        <div className="md:w-1/2 flex justify-center md:justify-end">
+        {/* <div className="md:w-1/2 flex justify-center md:justify-end"> */}
+        <div className="flex justify-center md:justify-end">
           <Tilt
             className="w-48 h-48 sm:w-64 sm:h-64 md:w-[30rem] md:h-[30rem] border-4 border-purple-700 rounded-full"
             tiltMaxAngleX={20}
@@ -83,9 +84,9 @@ const About = () => {
             transitionSpeed={1000}
             gyroscope={true}
           >
-             
 
-{/* ------------------------------PROFILE IMAGE NEEDS TO BE CHANGED---------------------------------------------------------------- */}
+
+            {/* ------------------------------PROFILE IMAGE NEEDS TO BE CHANGED---------------------------------------------------------------- */}
             <img
               src={profileImage}
               alt="Vashu Kumar"

@@ -44,8 +44,8 @@ const Footer = () => {
 
             
             // /CHANGE LINKS
-            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/tarun-kaushik-553b441a4" },
-            { icon: <FaInstagram />, link: "https://www.instagram.com/coding_.master/" },
+            { icon: <FaLinkedin />, link: "#" },
+            { icon: <FaInstagram />, link: "#" },
             
           ].map((item, index) => (
             <a

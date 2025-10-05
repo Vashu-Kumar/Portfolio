@@ -44,7 +44,7 @@ const Work = () => {
               <img
                 src={project.image}
                 alt={project.title}
-                className="w-full h-48 object-cover rounded-xl"
+                className="w-full h-30 object-cover rounded-xl"
               />
             </div>
             <div className="p-6">
@@ -71,8 +71,10 @@ const Work = () => {
 
       {/* Modal Container */}
       {selectedProject && (
+        // <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
-          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl overflow-hidden relative">
+          {/* <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-2xl overflow-hidden relative"> */}
+          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-[28rem] overflow-hidden relative">
             <div className="flex justify-end p-4">
               <button
                 onClick={handleCloseModal}
