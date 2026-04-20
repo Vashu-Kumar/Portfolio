@@ -3,10 +3,7 @@ import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
 
 
-
-// ------------------------------FIRST CHANGE PROFILE IMAGE----------------------------------------------------------------
 import profileImage from '../../assets/profile2.png';
-
 
 
 const About = () => {
@@ -31,7 +28,7 @@ const About = () => {
             <span className="text-white">I am a </span>
             <ReactTypingEffect
               text={[
-                'Fullstack Developer',
+                'Full-Stack Developer',
                 'Coder',
               ]}
               speed={100}
@@ -55,7 +52,7 @@ const About = () => {
 
 
 
-          {/* -----------------------------RESUME LINK  NEEDS TO BE CAHNGED---------------------------------------------------------------- */}
+          {/* -----------------------------RESUME LINK  NEEDS TO BE CHANGED---------------------------------------------------------------- */}
 
           {/* Resume Button */}
           <a
@@ -76,7 +73,7 @@ const About = () => {
         {/* <div className="md:w-1/2 flex justify-center md:justify-end"> */}
         <div className="flex justify-center md:justify-end">
           <Tilt
-            className="w-48 h-48 sm:w-64 sm:h-64 md:w-[30rem] md:h-[30rem] border-4 border-purple-700 rounded-full"
+            className="w-48 h-48 sm:w-64 sm:h-64 md:w-[22rem] md:h-[22rem] border-4 border-purple-700 rounded-full"
             tiltMaxAngleX={20}
             tiltMaxAngleY={20}
             perspective={1000}
