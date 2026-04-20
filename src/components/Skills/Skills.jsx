@@ -48,9 +48,9 @@ const Skills = () => (
                   <img
                     src={skill.logo}
                     alt={`${skill.name} logo`}
-                    className="w-6 h-6 sm:w-8 sm:h-8"
+                    className="w-4 h-4 sm:w-5 sm:h-5"
                   />
-                  <span className="text-xs sm:text-sm text-gray-300">
+                  <span className="text-sm sm:text-xs text-gray-300">
                     {skill.name}
                   </span>
                 </div>
