@@ -15,8 +15,6 @@ const Footer = () => {
       <div className="container mx-auto text-center">
         {/* Name / Logo */}
 
-
-        {/* CHANGE YOUR NAME */}
         <h2 className="text-xl font-semibold text-purple-500">Vashu Kumar</h2>
 
         {/* Navigation Links - Responsive */}
@@ -40,9 +38,7 @@ const Footer = () => {
 
         {/* Social Media Icons - Responsive */}
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
-          {[
-
-            
+          {[  
             // /CHANGE LINKS
             { icon: <FaLinkedin />, link: "#" },
             { icon: <FaInstagram />, link: "#" },

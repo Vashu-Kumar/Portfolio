@@ -1,5 +1,3 @@
-<!-- change this deployment Link ---- (https://portfolio-mauve-ten-g85z459epl.vercel.app/)  in line 12 and 35 -->
-
 
 # 🌐 Animated Portfolio Website
 
@@ -26,8 +24,6 @@ A sleek, responsive, and fully customizable **animated portfolio website** built
 - Professional sections: About, Skills, Projects, Contact, etc. 👨‍💻
 
 
-
-
 ## 🌟 Credits
 
-This project was created with ❤️ by [Vashu Kumar](https://portfolio-mauve-ten-g85z459epl.vercel.app/).
+This project was created with ❤️ by [Vashu Kumar](https://portfolio-mauve-ten-g85z459epl.vercel.app/)

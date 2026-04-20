@@ -24,9 +24,9 @@ const CursorFollower = () => {
     return (
         <div
             ref={cursorRef}
-            className="fixed top-0 left-0 w-3 h-3 rounded-full pointer-events-none z-[9999]"
+            className="fixed top-0 left-0 w-3 h-3 rounded-full pointer-events-none z-[9999] "
             style={{
-                background: "#2db1ee",
+                background: "#f06fcf",
                 backdropFilter: "blur(10px)",
                 transform: "translate(-50%, -50%)",
             }}

@@ -29,10 +29,8 @@ const Navbar = () => {
   };
 
 
-// -----------------------------EXPERIENCE NEEDS TO BE CHANGED----------------------------------------------------------------------------
-// IF YOU HAVE AN EXPERIENCE THEN MOVE IT BELOW IN  menuItems
 
-
+     { /* ---------------EXPERIENCE----------------- */  }
 // { id: "experience", label: "Experience" },  
 
 
@@ -77,10 +75,6 @@ const Navbar = () => {
         </ul>
 
 
- 
-{/*----------------------------- GITHUB AND LINKEDIN NEEDS TO BE CHANGED---------------------------------------------------------------------------- */}
-
-
         {/* Social Icons */}
         <div className="hidden md:flex space-x-4">
           <a
@@ -91,6 +85,8 @@ const Navbar = () => {
           >
             <FaGithub size={24} />
           </a>
+
+{ /* -----------------------------ADD LINKEDLIN LINK HERE----------------------------*/ }
           <a
             href="#"
             target="_blank"
@@ -135,9 +131,6 @@ const Navbar = () => {
             ))}
 
 
-
-{/*----------------------------- GITHUB AND LINKEDIN NEEDS TO BE CHANGED---------------------------------------------------------------------------- */}
-
             <div className="flex space-x-4">
               <a
                 href="https://github.com/Vashu-Kumar"
@@ -147,6 +140,8 @@ const Navbar = () => {
               >
                 <FaGithub size={24} />
               </a>
+
+{ /* ----------------------ADD LINKEDLIN LINK HERE----------------------*/ }
               <a
                 href="#"
                 target="_blank"

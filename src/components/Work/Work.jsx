@@ -1,7 +1,4 @@
-{/*----------------------------- NO WORK SO COMMENT OUT ALL OF THIS---------------------------------------------------------------------------- */}
-
-
-
+{ /*-- CURRENT I DON'T HAVE ANY WORK EXPERIENCE I WILL UPDATE IT LATER  */ }
 
 import React, { useState } from "react";
 import { projects } from "../../constants";

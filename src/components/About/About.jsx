@@ -48,15 +48,9 @@ const About = () => {
             web applications with modern technologies
           </p>
 
-
-
-
-
-          {/* -----------------------------RESUME LINK  NEEDS TO BE CHANGED---------------------------------------------------------------- */}
-
           {/* Resume Button */}
           <a
-            href="#"
+            href="https://drive.google.com/file/d/1-oazZnL09JyOcD-7rhUZqnYxVlYoEH4S/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
@@ -81,9 +75,7 @@ const About = () => {
             transitionSpeed={1000}
             gyroscope={true}
           >
-
-
-            {/* ------------------------------PROFILE IMAGE NEEDS TO BE CHANGED---------------------------------------------------------------- */}
+{/* ------------------------------PROFILE IMAGE----------------------------- */}
             <img
               src={profileImage}
               alt="Vashu Kumar"

@@ -29,19 +29,16 @@ import vscodeLogo from './assets/tech_logo/vscode.png';
 import postmanLogo from './assets/tech_logo/postman.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 
-
+{ /* ----------------------PROJECT LOGO ----------------*/ }
 import movierecLogo from './assets/work_logo/movie_rec.png';
 
 
-// Education Section Logo's
+{ /* ----------------------EDUCATION LOGO ----------------*/ }
 import upsLogo from './assets/education_logo/ups_logo.png';
 
 
 
-
-
-
-// ------------------------------SKILL INFO ----------------------------------------------------------------
+{ /* ------------------------------SKILL INFO --------------------------------- */ }
 
 export const SkillsInfo = [
   {
@@ -88,7 +85,7 @@ export const SkillsInfo = [
 ];
 
 
-// ------------------------------ EDUCATION INFO ----------------------------------------------------------------
+{ /* ------------------------------ EDUCATION INFO ---------------------------------*/ }
 export const education = [
   {
     id: 0,
@@ -127,7 +124,7 @@ export const education = [
 ];
 
 
-// -------------GITHUB AND WEBAPP LINK OF EACH PROJECTS IF DEPLOYED----------------------------------------------------------------
+{ /* ----GITHUB AND WEBAPP LINK OF EACH PROJECTS IF DEPLOYED-----------------*/ }
 
 export const projects = [
   {
@@ -140,14 +137,14 @@ export const projects = [
     github: "https://github.com/Vashu-Kumar/MovieRecommender",
     webapp: "https://movie-recommender-six-kappa.vercel.app/",
   },
-  {
-    id: 1,
-    title: "Typing Test",
-    description: "",
-    // image: ,
-    tags: ["HTML", "CSS" , "JAVASCRIPT"],
-    github: "",
-    webapp: "",
-  }
+  // {
+  //   id: 1,
+  //   title: "Typing Test",
+  //   description: "",
+  //   // image: ,
+  //   tags: ["HTML", "CSS" , "JAVASCRIPT"],
+  //   github: "",
+  //   webapp: "",
+  // }
 ];
 
