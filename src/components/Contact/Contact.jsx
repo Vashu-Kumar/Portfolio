@@ -72,14 +72,9 @@ const Contact = () => {
         </h3>
 
         <form ref={form} onSubmit={sendEmail} className="mt-4 flex flex-col space-y-4">
-
-          {/* Hidden fields to match EmailJS template variables */}
-          <input type="hidden" name="to_name" value="Vashu Kumar" />
-          <input type="hidden" name="name" value="Portfolio Visitor" />
-
           <input
             type="email"
-            name="email"         
+            name="from_email"         
             placeholder="Your Email"
             required
             className="w-full p-3 rounded-md bg-[#131025] text-white border border-gray-600 focus:outline-none focus:border-purple-500"
