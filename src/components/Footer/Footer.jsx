@@ -60,7 +60,7 @@ const Footer = () => {
         <p className="text-sm text-gray-400 mt-6">
 
           {/* CHANGE WITH YOUR NAME */}
-          © 2025 Vashu Kumar. All rights reserved.
+          © 2026 Vashu Kumar. All rights reserved.
         </p>
       </div>
     </footer>
