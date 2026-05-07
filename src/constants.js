@@ -19,8 +19,6 @@ import sqlLogo from './assets/tech_logo/sql.png'
 
 
 import javaLogo from './assets/tech_logo/java.png';
-import cLogo from './assets/tech_logo/c.png';
-import cppLogo from './assets/tech_logo/cpp.png';
 
 
 import gitLogo from './assets/tech_logo/git.png';
@@ -46,7 +44,6 @@ export const SkillsInfo = [
     skills: [
       { name: 'HTML', logo: htmlLogo },
       { name: 'CSS', logo: cssLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
       { name: 'React JS', logo: reactjsLogo },
       { name: 'Tailwind CSS', logo: tailwindcssLogo },
       { name: 'GSAP', logo: gsapLogo },
@@ -66,8 +63,6 @@ export const SkillsInfo = [
   {
     title: 'Languages',
     skills: [
-      { name: 'C', logo: cLogo },
-      { name: 'C++', logo: cppLogo },
       { name: 'Java', logo: javaLogo },
       { name: 'JavaScript', logo: javascriptLogo },
     ],
@@ -137,14 +132,5 @@ export const projects = [
     github: "https://github.com/Vashu-Kumar/MovieRecommender",
     webapp: "https://movie-recommender-six-kappa.vercel.app/",
   },
-  // {
-  //   id: 1,
-  //   title: "Typing Test",
-  //   description: "",
-  //   // image: ,
-  //   tags: ["HTML", "CSS" , "JAVASCRIPT"],
-  //   github: "",
-  //   webapp: "",
-  // }
 ];
 

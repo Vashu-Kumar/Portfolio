@@ -14,6 +14,10 @@ const CursorFollower = () => {
             });
         };
 
+        if(window.innerHeight < 768){
+            return
+        }
+
         window.addEventListener("mousemove", moveCursor);
 
         return () => {
@@ -24,7 +28,7 @@ const CursorFollower = () => {
     return (
         <div
             ref={cursorRef}
-            className="fixed top-0 left-0 w-3 h-3 rounded-full pointer-events-none z-[9999] "
+            className="fixed top-0 left-0 w-3 h-3 rounded-full pointer-events-none z-[9999]"
             style={{
                 background: "#f06fcf",
                 backdropFilter: "blur(10px)",
