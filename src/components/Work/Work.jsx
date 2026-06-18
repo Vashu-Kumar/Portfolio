@@ -68,11 +68,9 @@ const Work = () => {
 
       {/* Modal Container */}
       {selectedProject && (
-        // <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-90 p-4">
-          {/* <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-2xl overflow-hidden relative"> */}
-          <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-[28rem] overflow-hidden relative">
-            <div className="flex justify-end p-4">
+            <div className="bg-gray-900 rounded-xl shadow-2xl lg:w-[70%] w-[80%] max-w-[32rem] overflow-hidden relative">
+            <div className="flex justify-end p-2">
               <button
                 onClick={handleCloseModal}
                 className="text-white text-3xl font-bold hover:text-purple-500"
@@ -89,14 +87,14 @@ const Work = () => {
                   className="lg:w-full w-[95%] object-contain rounded-xl shadow-2xl"
                 />
               </div>
-              <div className="lg:p-8 p-6">
+              <div className="lg:p-6 p-4">
                 <h3 className="lg:text-3xl font-bold text-white mb-4 text-md">
                   {selectedProject.title}
                 </h3>
-                <p className="text-gray-400 mb-6 lg:text-base text-xs">
+                <p className="text-gray-400 mb-2 lg:text-base text-xs">
                   {selectedProject.description}
                 </p>
-                <div className="flex flex-wrap gap-2 mb-6">
+                <div className="flex flex-wrap gap-2 mb-2">
                   {selectedProject.tags.map((tag, index) => (
                     <span
                       key={index}
@@ -107,14 +105,14 @@ const Work = () => {
                   ))}
                 </div>
                 <div className="flex gap-4">
-                  {/* <a
+                  <a
                     href={selectedProject.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-1/2 bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-2 py-1 rounded-xl lg:text-xl text-sm font-semibold text-center"
                   >
                     View Code
-                  </a> */}
+                  </a>
                   <a
                     href={selectedProject.webapp}
                     target="_blank"

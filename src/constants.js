@@ -29,6 +29,7 @@ import vercelLogo from './assets/tech_logo/vercel.png';
 
 { /* ----------------------PROJECT LOGO ----------------*/ }
 import movierecLogo from './assets/work_logo/movie_rec.png';
+import libraryLogo from './assets/work_logo/central_library.png';
 
 
 { /* ----------------------EDUCATION LOGO ----------------*/ }
@@ -131,6 +132,16 @@ export const projects = [
     tags: ["React JS", "API", "HTML", "CSS", "JavaScript"],
     github: "https://github.com/Vashu-Kumar/MovieRecommender",
     webapp: "https://movie-recommender-six-kappa.vercel.app/",
+  },
+  {
+    id: 1,
+    title: "Library Management System",
+    description:
+      "A comprehensive library management system designed to streamline the operations of libraries. It offers features for cataloging books, managing user accounts, and tracking borrowing activities.",
+    image: libraryLogo,
+    tags: ["React JS", "Tailwind CSS", "Java", "Spring Boot", "PostgreSQL"],
+    github: "https://github.com/Vashu-Kumar/LibraryManagementFrontend.git",
+    webapp: "https://library-management-frontend-gold.vercel.app/",
   },
 ];
 

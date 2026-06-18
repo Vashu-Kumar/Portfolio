@@ -40,7 +40,7 @@ const Footer = () => {
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
           {[  
             // /CHANGE LINKS
-            { icon: <FaLinkedin />, link: "#" },
+            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/vashu-kumar-870486414/" },
             { icon: <FaInstagram />, link: "#" },
             
           ].map((item, index) => (

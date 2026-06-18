@@ -10,7 +10,7 @@ const About = () => {
   return (
     <section
       id="about"
-      className="py-4 px-[7vw] md:px-[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-32"
+      className="px-[7vw] md:px-[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-32"
     >
       <div className="flex flex-col-reverse md:flex-row justify-between items-center">
         {/* Left Side */}
@@ -42,10 +42,8 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I’m a Full-Stack Developer skilled in both front-end and
-            back-end development. I specialize in the MERN stack and
-            Java, building seamless, scalable, and efficient
-            web applications with modern technologies
+            Aspiring Full-Stack Developer with hands-on experience in designing, developing, and deploying scalable web applications using Java, React.js, JavaScript, the MERN Stack, and PostgreSQL. Skilled in building RESTful APIs. Proven ability through a portfolio of full-stack projects, demonstrating expertise in writing clean, maintainable, and efficient code.
+
           </p>
 
           {/* Resume Button */}
@@ -75,7 +73,7 @@ const About = () => {
             transitionSpeed={1000}
             gyroscope={true}
           >
-{/* ------------------------------PROFILE IMAGE----------------------------- */}
+            {/* ------------------------------PROFILE IMAGE----------------------------- */}
             <img
               src={profileImage}
               alt="Vashu Kumar"
